@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varázsműhely – játék • mozgás • fejlesztés | Dunaszerdahely</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Varázsműhely Dunaszerdahely - Kifejezetten csecsemőknek és kisgyermekeknek tervezett játékos, fejlesztő foglalkozások. Beszédindító, kádas program (babalebegtetés) és szenzoros játékok.">
+  <meta name="keywords" content="Varázsműhely, babafoglalkozás, gyerekfejlesztés, beszédindító, babalebegtetés, kádas program, szenzoros játékok, Dunaszerdahely, mozgásfejlesztés">
+  <meta name="author" content="Varázsműhely">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Varázsműhely – játék • mozgás • fejlesztés">
+  <meta property="og:description" content="Kifejezetten csecsemőknek és kisgyermekeknek tervezett játékos, fejlesztő foglalkozások Dunaszerdahelyen. Foglalj online időpontot!">
+  <meta property="og:image" content="images/hero-illustration.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/varazsmuhely-logo.png">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="home">
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="#home" class="logo" aria-label="Varázsműhely főoldal">
+        <img src="images/varazsmuhely-logo.png" alt="Varázsműhely logó">
+        <div class="logo-text">
+          <span>Varázsműhely</span>
+          <span class="logo-subtitle">játék • mozgás • fejlesztés</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav" aria-label="Fő navigáció">
+        <ul class="desktop-nav-list">
+          <li><a class="desktop-nav-link" href="#home">Kezdőlap</a></li>
+          <li><a class="desktop-nav-link" href="#services">Foglalkozások</a></li>
+          <li><a class="desktop-nav-link" href="#philosophy">Rólunk</a></li>
+          <li><a class="desktop-nav-link" href="#booking">Foglalás</a></li>
+          <li><a class="desktop-nav-link" href="#contact">Kapcsolat</a></li>
+        </ul>
+        <a href="#booking" class="btn btn-primary">Időpontfoglalás</a>
+      </nav>
+
+      <!-- Hamburger Button (Mobile Menu Trigger) -->
+      <button class="hamburger" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger-box">
+          <span class="hamburger-inner"></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay Menu -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="#home">Kezdőlap</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="#services">Foglalkozások</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="#philosophy">Rólunk</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="#booking">Foglalás</a></li>
+      <li class="mobile-nav-item"><a class="mobile-nav-link" href="#contact">Kapcsolat</a></li>
+    </ul>
+    <div class="mobile-menu-cta">
+      <a href="#booking" class="btn btn-primary">Időpontot foglalok</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <!-- Decorative Ornaments -->
+      <div class="ornament ornament-1"></div>
+      <div class="ornament ornament-2"></div>
+
+      <div class="container hero-grid">
+        <!-- Text Content -->
+        <div class="hero-content">
+          <span class="hero-badge">Szeretettel várunk Dunaszerdahelyen!</span>
+          <h1 class="hero-title">Ahol a játék, a mozgás és a fejlődés találkozik</h1>
+          <p class="hero-description">
+            Kifejezetten csecsemőknek és kisgyermekeknek tartunk játékos, fejlesztő foglalkozásokat egy barátságos, meleg és elfogadó környezetben. Segítünk a legkisebbeknek felfedezni a világot.
+          </p>
+          <div class="hero-actions">
+            <a href="#booking" class="btn btn-primary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              Időpontot foglalok
+            </a>
+            <a href="#services" class="btn btn-secondary">
+              Foglalkozásaink
+            </a>
+          </div>
+        </div>
+
+        <!-- Illustration Image -->
+        <div class="hero-image-wrapper">
+          <div class="blob-backdrop"></div>
+          <div class="hero-image">
+            <img src="images/hero-illustration.jpg" alt="Vidám kisgyermek játszik és pancsol a Varázsműhelyben">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services (Foglalkozások) Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <h2 class="section-title">Foglalkozásaink</h2>
+        <p class="section-subtitle">
+          Minden programunkat a babák és kisgyermekek testi, mozgásos és idegrendszeri fejlődését szem előtt tartva alakítottuk ki.
+        </p>
+
+        <div class="services-grid">
+          <!-- Service 1: Beszédindító -->
+          <article class="service-card card-mint">
+            <div class="service-icon-box">🗣️</div>
+            <h3>Beszédindító & Fejlesztő</h3>
+            <p>
+              Logopédiai alapú délelőtti foglalkozások a 2-4 éves korosztály számára. Katona Nagy Kata logopédus vezetésével, játékos módszerekkel támogatjuk a kicsik beszédfejlődését, kifejezőkészségét és kommunikációs bátorságát. Ideális választás az óvoda előkészítésére is!
+            </p>
+            <div class="service-card-footer">
+              <span class="service-tag">2-4 éves korosztály</span>
+            </div>
+          </article>
+
+          <!-- Service 2: Kádas program -->
+          <article class="service-card card-peach">
+            <div class="service-icon-box">🛁</div>
+            <h3>Kádas Program (Babalebegtetés)</h3>
+            <p>
+              Ideális választás már egészen korai életkorban. A korai kezdés fő célja az érzelmi biztonság erősítése: a 6–8 hónapos korban természetesen megjelenő idegenektől való óvatosság előtt a babák könnyebben szokják meg az új környezetet és a vízi közeget, így az élmény örömteli és megnyugtató marad.
+            </p>
+            <div class="service-card-footer">
+              <span class="service-tag">Korai csecsemőkor</span>
+            </div>
+          </article>
+
+          <!-- Service 3: Szenzoros játékok -->
+          <article class="service-card card-yellow">
+            <div class="service-icon-box">🧩</div>
+            <h3>Szenzoros Érzékszervi Játékok</h3>
+            <p>
+              Kreatív, maszatolós és felfedező játékok, ahol az öntés, szórás, gyúrás és csipeszelés segítségével a gyermekek megismerik a méreteket, mennyiségeket, textúrákat és a hőmérsékletet. Ez a komplex élmény egyszerre támogatja a finommotorikát, a testtudatot, a szem-kéz koordinációt és a problémamegoldó képességet.
+            </p>
+            <div class="service-card-footer">
+              <span class="service-tag">Érzékszervi integráció</span>
+            </div>
+          </article>
+
+          <!-- Service 4: Mozgás & Idegrendszer -->
+          <article class="service-card card-blue">
+            <div class="service-icon-box">🧠</div>
+            <h3>Komplex Mozgás- & Idegrendszer-fejlesztés</h3>
+            <p>
+              Hiszünk abban, hogy a fejlődés alapja a biztonságérzet. Foglalkozásainkon gyengéd, elfogadó hozzáállással, több módszer integrálásával és a testi-mozgásos-idegrendszeri egyensúly támogatásával segítünk. A fejlesztést szükség esetén kiropraktőr vagy oszteoterapeuta gyengéd manuális technikái egészítik ki.
+            </p>
+            <div class="service-card-footer">
+              <span class="service-tag">Holisztikus megközelítés</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy (Filozófiánk / Rólunk) Section -->
+    <section id="philosophy" class="philosophy">
+      <div class="container philosophy-container">
+        <!-- Left text content -->
+        <div class="philosophy-text">
+          <h2 class="section-title" style="left:0; transform:none; display:block;">Filozófiánk</h2>
+          <p class="section-subtitle" style="text-align:left; margin: 20px 0 30px 0;">
+            Hogyan támogatjuk a hozzánk látogató gyermekeket?
+          </p>
+
+          <blockquote>
+            "Hiszek abban, hogy az idegrendszer akkor képes a leghatékonyabban tanulni, amikor a gyermek biztonságban érzi magát."
+          </blockquote>
+
+          <p>
+            A Varázsműhelyben arra törekszünk, hogy a foglalkozások gyengédek, elfogadóak és a gyermekek számára a lehető legkomfortosabbak legyenek. Nem egyetlen elméletben vagy merev módszerben gondolkodunk: az idegrendszeri, testi és mozgásos oldal összehangolásával támogatjuk az egyéni ütemű fejlődést.
+          </p>
+
+          <div class="philosophy-list">
+            <div class="philosophy-item">
+              <div class="philosophy-check">✓</div>
+              <p>Biztonságot adó, gyengéd és elfogadó hozzáállás</p>
+            </div>
+            <div class="philosophy-item">
+              <div class="philosophy-check">✓</div>
+              <p>Összehangolt mozgásos és testi fejlesztés</p>
+            </div>
+            <div class="philosophy-item">
+              <div class="philosophy-check">✓</div>
+              <p>Kiegészítő funkcionális és manuális terápiás támogatás</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right design graphic -->
+        <div class="hero-image-wrapper">
+          <div class="blob-backdrop" style="background-color: var(--pastel-peach);"></div>
+          <!-- Visual decoration simulating play zone -->
+          <div class="hero-image" style="background-color: var(--pastel-yellow-light); padding: 40px; display: flex; flex-direction: column; gap: 20px; align-items: center; text-align: center; border-radius: 40px;">
+            <div style="font-size: 3.5rem;">🧸🎨🛁</div>
+            <h4 style="font-family: var(--font-heading); font-size: 1.5rem; color: var(--text-main);">Varázsműhely élmények</h4>
+            <p style="font-size: 0.95rem; color: var(--text-muted);">Minden játékos foglalkozásunk célja, hogy a gyermekek felszabadultan, örömteli pillanatokon keresztül fedezzék fel képességeiket és váljanak magabiztosabbá.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking (Foglalás) Section -->
+    <section id="booking" class="booking">
+      <div class="container">
+        <h2 class="section-title">Időpontfoglalás</h2>
+        <p class="section-subtitle">
+          Válaszd ki a legmegfelelőbb időpontot és regisztrálj be online a Bookio foglalási rendszerünkben.
+        </p>
+
+        <div class="booking-box">
+          <div class="booking-header">
+            <h3>Online Foglalási Rendszer</h3>
+            <p>A foglalás egyszerű és gyors. Kattints a kívánt időpontra, add meg az adataidat, és várunk benneteket a foglalkozáson!</p>
+          </div>
+
+          <!-- Bookio Widget Iframe Container -->
+          <div class="booking-iframe-container">
+            <iframe class="booking-iframe" src="https://services.bookio.com/varazsmuhely/widget?lang=hu" title="Bookio Varázsműhely foglalás widget"></iframe>
+          </div>
+
+          <!-- Fallback and Direct Access Link -->
+          <div class="booking-fallback">
+            <p>Nem jelenik meg megfelelően a foglalási ablak?</p>
+            <a href="https://services.bookio.com/varazsmuhely/widget?lang=hu" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              Megnyitás közvetlenül a Bookio oldalán
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2 class="section-title">Kapcsolat</h2>
+        <p class="section-subtitle">
+          Keress minket bizalommal vagy látogass el hozzánk dunaszerdahelyi stúdiónkba.
+        </p>
+
+        <div class="contact-grid">
+          <!-- Information Card -->
+          <div class="contact-card contact-card-peach">
+            <h3>📍 Elérhetőségek & Cím</h3>
+            <div class="contact-list">
+              <!-- Address -->
+              <div class="contact-item">
+                <div class="contact-icon">🏠</div>
+                <div class="contact-text">
+                  <h4>Címünk</h4>
+                  <p>Námestie Ármina Vámberyho 52/3<br>929 01 Dunajská Streda (Dunaszerdahely)<br><small style="color: var(--text-muted); font-weight:600;">(A Városháza mögött, a Forza-fittel szemben)</small></p>
+                </div>
+              </div>
+
+              <!-- Social Media -->
+              <div class="contact-item">
+                <div class="contact-icon">📱</div>
+                <div class="contact-text">
+                  <h4>Közösségi média</h4>
+                  <p>Inspirációért és friss hírekért kövesd Facebook oldalunkat:</p>
+                  <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" style="font-weight: 700; color: var(--text-main); text-decoration: underline; display: inline-flex; align-items: center; gap: 4px; margin-top: 6px;">
+                    Varázsműhely a Facebookon ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Opening Hours Card -->
+          <div class="contact-card contact-card-yellow">
+            <h3>⏰ Nyitvatartás</h3>
+            <div class="hours-list">
+              <div class="hours-row">
+                <span class="hours-day">Hétfő – Péntek</span>
+                <span class="hours-time">9:00 – 17:00</span>
+              </div>
+              <div class="hours-row">
+                <span class="hours-day">Szombat</span>
+                <span class="hours-time">9:00 – 12:00</span>
+              </div>
+              <div class="hours-row closed">
+                <span class="hours-day">Vasárnap</span>
+                <span class="hours-time">Zárva</span>
+              </div>
+            </div>
+            <p style="margin-top: 24px; font-size: 0.95rem; color: var(--text-muted); font-style: italic; text-align: center;">
+              Foglalkozásainkra a helyek száma korlátozott, ezért kérjük, minden esetben foglalj előre időpontot!
+            </p>
+          </div>
+        </div>
+
+        <!-- Map Embed -->
+        <div style="margin-top: 40px;">
+          <div class="map-container">
+            <iframe class="map-iframe" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2670.0885694251515!2d17.614951276174036!3d47.99267546123809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476b9d66411edc69%3A0x905c0391ed3446d0!2zVkFSw4FaU03FsEhFTFk!5e0!3m2!1shu!2ssk!4v1786700365757!5m2!1shu!2ssk" title="Varázsműhely térkép"></iframe>
+          </div>
+          <div style="text-align: center; margin-top: 10px;">
+            <a href="https://www.openstreetmap.org/?mlat=47.9926&amp;mlon=17.6176#map=16/47.9926/17.6176" target="_blank" rel="noopener noreferrer" style="font-size: 0.9rem; color: var(--text-muted); text-decoration: underline;">
+              Nagyobb térkép megnyitása
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Bottom -->
+  <footer class="footer-bottom">
+    <div class="container footer-bottom-container">
+      <div class="social-links">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+          <svg style="width: 20px; height: 20px; fill: currentColor; margin-top: 10px;" viewBox="0 0 24 24">
+            <path d="M9 8H7v3h2v9h3v-9h3l.5-3H12V6c0-.88.39-1 1-1h2V2h-3c-2.9 0-5 1.79-5 5v1z"/>
+          </svg>
+        </a>
+      </div>
+      <p>&copy; <span id="current-year"></span> Varázsműhely. Minden jog fenntartva.</p>
+      <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 4px;">Játék • Mozgás • Fejlesztés babáknak és kisgyermekeknek</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript App -->
+  <script src="app.js"></script>
+</body>
+</html>
